@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "3557fdf445e4a0f045a5abbf57352964",
+    "content-hash": "21d7f5a6448451b157d0fed57a6eda25",
     "packages": [
         {
             "name": "bordoni/phpass",
@@ -3554,5 +3554,5 @@
         "php": ">=7.2||>=8.1"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.6.0"
+    "plugin-api-version": "2.9.0"
 }
